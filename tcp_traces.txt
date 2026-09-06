@@ -7,7 +7,7 @@ VENV="$3"
 TCP_TOOL=$(which tcpstates-bpfcc || which tcpstates)
 
 if [ -z "$TCP_TOOL" ]; then
-    echo "❌ tcpstates not found"
+    echo " tcpstates not found"
     exit 1
 fi
 
@@ -106,5 +106,5 @@ echo "TRACE_END $(date)" >> "$OUT"
 # VALIDATE
 # =========================
 if [ ! -s "$OUT" ]; then
-    echo "⚠️ No TCP data captured" >> "$OUT"
+    echo " No TCP data captured" >> "$OUT"
 fi
